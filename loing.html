@@ -1,0 +1,32 @@
+<link rel="stylesheet" href="style.css">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Formulario Responsivo</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<form action="/login" method="post" class="login-form">
+    <h2>Iniciar Sesión</h2>
+
+    <div class="form-group">
+      <label for="usuario">Usuario</label>
+      <input type="text" id="usuario" name="usuario" placeholder="Escribe tu usuario" required>
+    </div>
+
+    <div class="form-group">
+      <label for="clave">Contraseña</label>
+      <input type="password" id="clave" name="clave" placeholder="Escribe tu contraseña" required>
+    </div>
+
+    <div class="form-buttons">
+      <input type="submit" value="Entrar">
+      <input type="reset" value="Limpiar">
+    </div>
+    
+    <p class="extra">¿No tienes cuenta? <a href="registro.html">Regístrate aquí</a></p>
+  </form>
+</body>
+</html>
